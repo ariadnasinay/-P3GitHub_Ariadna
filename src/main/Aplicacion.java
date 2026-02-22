@@ -26,6 +26,8 @@ public class Aplicacion {
         // Genera un número aleatorio entre 1 y 100
         int secreto = (int) (Math.random() * 100) + 1;
 
+        NuevaFuncionalidad.jugarConDificultad();
+        
         // Scanner para leer los datos introducidos por el usuario
         Scanner teclado = new Scanner(System.in);
 
